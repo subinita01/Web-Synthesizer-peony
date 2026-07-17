@@ -257,4 +257,3 @@ If you encounter any issues or have suggestions:
 
 **Happy Synthesizing! 🎹**
 
-Made with ❤️ by [subinita01](https://github.com/subinita01)
